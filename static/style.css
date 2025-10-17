@@ -1,0 +1,35 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f5f8fa;
+  }
+  
+  .card {
+    border-radius: 18px;
+  }
+  
+  .accordion-button {
+    font-weight: 600;
+    background-color: #e9f2ff;
+  }
+  
+  .btn-primary {
+    background: linear-gradient(45deg, #007bff, #0056d2);
+    border: none;
+    font-size: 1.1rem;
+    padding: 10px 24px;
+  }
+  
+  .btn-primary:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  }
+  
+  small.text-muted {
+    font-size: 0.8rem;
+  }
+  
+  footer {
+    background: #f0f0f0;
+    border-top: 1px solid #ddd;
+  }
+  
